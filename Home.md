@@ -1,1 +1,1 @@
-Welcome to the math266-motivic wiki!
+Here is a list of potential [[Extra topics|Extra topics]] students of the class will add to the appendices.
