@@ -28,7 +28,7 @@ Write some exposition about constructing Jouanolou devices, and the settings in 
 * Asok: [The Jouanolou-Thomas homotopy lemma](https://dornsife.usc.edu/aravind-asok/wp-content/uploads/sites/213/2023/06/Jouanolou.pdf)
 * BHQW for construction of Jouanolou devices: [Making the motivic group structure on the endomorphisms of the projective line explicit](https://arxiv.org/pdf/2306.00628)
 
-### 🟠 The James construction motivically
+### 🟠 The James construction motivically (Matthew Niemiro)
 Discuss the motivic James construction
 * Devalapurkar and Haine: On the James and Hilton–Milnor Splittings,
 & the metastable EHP sequence
