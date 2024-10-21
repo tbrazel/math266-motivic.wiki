@@ -21,6 +21,7 @@ Explore the theory of _unimodular rows_ from the perspective of $\mathbb{A}^1$-h
 
 ### 🟢 Matsumoto's theorem
 Give a writeup of the isomorphism $K_2^M \cong K_2^Q$ between Milnor and Quillen $K$-theory
+* Try doing this via Matsumoto's original thesis. A more modern approach is due to [Hutchinson]([A new approach to Matsumoto's theorem](http://dx.doi.org/10.1007/BF00533156))
 
 ### 🟠 Jouanolou's device
 Write some exposition about constructing Jouanolou devices, and the settings in which they occur. References should include Jouanolou's original work, Thomason's expansion of it, and:
@@ -29,12 +30,16 @@ Write some exposition about constructing Jouanolou devices, and the settings in 
 
 ### 🟠 The James construction motivically
 Discuss the motivic James construction
+* Devalapurkar and Haine: On the James and Hilton–Milnor Splittings,
+& the metastable EHP sequence
+* Wickelgren and Williams: The simplicial EHP sequence in A1-algebraic topology
 
 ### 🟠 Real Betti realization
 Discuss Dugger's theorem that real motivic and $C_2$-equivariant homotopy theory are Quillen equivalent.
 
 ### 🟠 Hermitian $K$-theory
 Explore the Hermitian $K$-theory spectrum $\textbf{KO}$ and the properties of its homotopy sheaves
+* Hornbostel: [A1-representability of hermitian $K$-theory and Witt groups](https://www.maths.ed.ac.uk/~v1ranick/papers/horn.pdf)
 
 ### 🔴 Algebraic cobordism
 Discuss the construction of $\text{MGL}$ and its basic properties.
@@ -42,6 +47,8 @@ Discuss the construction of $\text{MGL}$ and its basic properties.
 
 ### 🔴 Model structures on simplicial presheaves
 Contrast the various model structures on simplicial presheaves (local, injective/projective, BG, etc.) and indicate how they relate to the $\infty$-categorical perspective we presented in this class
+* There's a [massive diagram on nLab](https://ncatlab.org/nlab/show/model+structure+on+simplicial+presheaves), and referencee can be found there
 
 ### 🔴 $\eta$-inverted cohomology
 Explore motivic cohomology theories where the Hopf element $\eta$ is inverted. Discuss their various properties
+* Bachmann and Hopkins: [$\eta$-periodic motivic stable homotopy theory over fields](https://arxiv.org/pdf/2005.06778)
