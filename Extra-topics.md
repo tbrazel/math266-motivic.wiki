@@ -35,13 +35,13 @@ Discuss the motivic James construction
 * Wickelgren and Williams: The simplicial EHP sequence in A1-algebraic topology
 
 ### 🟠 Real Betti realization
-Discuss Dugger's theorem that real motivic and $C_2$-equivariant homotopy theory are Quillen equivalent.
+Discuss Dugger's theorem comparing real motivic and $C_2$-equivariant homotopy theory.
 
 ### 🟠 Hermitian $K$-theory
 Explore the Hermitian $K$-theory spectrum $\textbf{KO}$ and the properties of its homotopy sheaves
 * Hornbostel: [A1-representability of hermitian $K$-theory and Witt groups](https://www.maths.ed.ac.uk/~v1ranick/papers/horn.pdf)
 
-### 🔴 Algebraic cobordism
+### 🔴 Algebraic cobordism (Keita Allen)
 Discuss the construction of $\text{MGL}$ and its basic properties.
 * Levine: [overview](https://arxiv.org/pdf/math/0304206), [book](https://doi-org.ezp-prod1.hul.harvard.edu/10.1007/3-540-36824-8)
 
