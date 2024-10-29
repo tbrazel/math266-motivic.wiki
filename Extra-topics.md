@@ -5,7 +5,7 @@ The primary assessment in this course is a writing assignment, to add an appendi
 ***
 
 
-### 🟢 $\mathbb{A}^1$-Euler characteristics
+### 🟢 $\mathbb{A}^1$-Euler characteristics (Atticus Wang)
 Give an introduction to the Euler characteristic of a dualizable motivic space/spectrum, valued in the Grothendieck--Witt ring of symmetric bilinear forms. Provide a cheatsheet of computational tricks and an overview of some known formulas and examples.
 * Levine-Raksit: [Motivic Gauss-Bonnet](https://arxiv.org/abs/1808.08385)
 * Levine: [Aspects of enumerative geometry with quadratic forms](https://arxiv.org/abs/1703.03049)
