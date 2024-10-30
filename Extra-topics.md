@@ -34,7 +34,7 @@ Discuss the motivic James construction
 & the metastable EHP sequence
 * Wickelgren and Williams: The simplicial EHP sequence in A1-algebraic topology
 
-### 🟠 Real Betti realization
+### 🟠 Real Betti realization (Howard Beck)
 Discuss Dugger's theorem comparing real motivic and $C_2$-equivariant homotopy theory.
 
 ### 🟠 Hermitian $K$-theory
