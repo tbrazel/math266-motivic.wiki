@@ -10,7 +10,7 @@ Give an introduction to the Euler characteristic of a dualizable motivic space/s
 * Levine-Raksit: [Motivic Gauss-Bonnet](https://arxiv.org/abs/1808.08385)
 * Levine: [Aspects of enumerative geometry with quadratic forms](https://arxiv.org/abs/1703.03049)
 
-### 🟢 $\mathbb{A}^1$-contractibility of varieties
+### 🟢 $\mathbb{A}^1$-contractibility of varieties (Sofía Marlasca Aparicio)
 Discuss $\mathbb{A}^1$-contractibility, giving some examples and computations
 * Asok-Østvær: [A^1-homotopy theory and contractible varieties: a survey](https://arxiv.org/abs/1903.07851)
 
