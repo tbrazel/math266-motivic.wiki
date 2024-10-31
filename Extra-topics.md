@@ -45,7 +45,7 @@ Explore the Hermitian $K$-theory spectrum $\textbf{KO}$ and the properties of it
 Discuss the construction of $\text{MGL}$ and its basic properties.
 * Levine: [overview](https://arxiv.org/pdf/math/0304206), [book](https://doi-org.ezp-prod1.hul.harvard.edu/10.1007/3-540-36824-8)
 
-### 🔴 Model structures on simplicial presheaves
+### 🔴 Model structures on simplicial presheaves (Peter Chon)
 Contrast the various model structures on simplicial presheaves (local, injective/projective, BG, etc.) and indicate how they relate to the $\infty$-categorical perspective we presented in this class
 * There's a [massive diagram on nLab](https://ncatlab.org/nlab/show/model+structure+on+simplicial+presheaves), and referencee can be found there
 
