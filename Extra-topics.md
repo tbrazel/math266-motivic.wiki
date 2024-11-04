@@ -30,6 +30,7 @@ Write some exposition about constructing Jouanolou devices, and the settings in 
 
 ### 🟠 The James construction motivically (Matthew Niemiro)
 Discuss the motivic James construction
+* Section 4.2 in [Neisendorfer](https://people.math.rochester.edu/faculty/jnei/exalgmethod.pdf)
 * Devalapurkar and Haine: On the James and Hilton–Milnor Splittings,
 & the metastable EHP sequence
 * Wickelgren and Williams: The simplicial EHP sequence in A1-algebraic topology
