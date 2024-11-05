@@ -19,7 +19,7 @@ Explore the theory of _unimodular rows_ from the perspective of $\mathbb{A}^1$-h
 * Lerbet: [Motivic stable cohomotopy and unimodular rows](https://arxiv.org/pdf/2206.11688)
 * Syed: [Symplectic orbits of unimodular rows](https://arxiv.org/pdf/2010.06669)
 
-### 🟢 Matsumoto's theorem
+### 🟢 Matsumoto's theorem (Jonathan Buchanan)
 Give a writeup of the isomorphism $K_2^M \cong K_2^Q$ between Milnor and Quillen $K$-theory
 * Try doing this via Matsumoto's original thesis. A more modern approach is due to [Hutchinson]([A new approach to Matsumoto's theorem](http://dx.doi.org/10.1007/BF00533156))
 
